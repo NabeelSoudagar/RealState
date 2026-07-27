@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://karunaduproperties.vercel.app/sitemap.xml
