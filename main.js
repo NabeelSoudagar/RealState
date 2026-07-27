@@ -325,7 +325,7 @@ function initPropertyModal() {
 
             // Generate WhatsApp Pre-filled text
             const waMsg = encodeURIComponent(`Hello Karunadu Properties, I would like to book a site visit and enquire about "${data.title}" (${data.location}) listed at ${data.price}.`);
-            const waUrl = `https://wa.me/918660377442?text=${waMsg}`;
+            const waUrl = `https://wa.me/918618171418?text=${waMsg}`;
 
             modalBody.innerHTML = `
                 <div class="modal-grid-inner">
