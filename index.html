@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karunadu Properties | The Hunt is Over</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animation Library CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="assets/images/logo.jpeg" alt="Karunadu Properties Logo">
+                <div class="logo-text">
+                    <h2>KARUNADU <span>PROPERTIES</span></h2>
+                    <p>THE HUNT IS OVER</p>
+                </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#properties">Properties</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#calculator">EMI Calc</a></li>
+                <li><a href="#why-belagavi">Why Belagavi</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact" class="btn-primary-outline">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <!-- Background Flat Video -->
+        <div class="hero-video-wrapper">
+            <video class="hero-video" autoplay muted loop playsinline>
+                <source src="assets/videos/i_am_building_a_website_for_re.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <div class="vip-badge"><i class="fas fa-crown"></i> BELAGAVI'S #1 TRUSTED REAL ESTATE MEDIATOR</div>
+            <h1 class="hero-title">SMART INVESTMENTS BEGIN WITH <span class="highlight">THE RIGHT LOCATION</span></h1>
+            <p class="hero-subtitle">Discover premium residences, high-growth commercial spaces, and verified plots in
+                Belagavi – The Smart City for a prosperous tomorrow.</p>
+
+            <!-- Smart Property Search Bar -->
+            <div class="hero-search-bar" data-aos="fade-up" data-aos-delay="200">
+                <form id="property-search-form" class="search-form">
+                    <div class="search-group">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div class="search-input-box">
+                            <label for="hero-location">Location</label>
+                            <select id="hero-location">
+                                <option value="all">All Belagavi Locations</option>
+                                <option value="Tilakwadi">Tilakwadi</option>
+                                <option value="Hindwadi">Hindwadi</option>
+                                <option value="Camp Area">Camp Area</option>
+                                <option value="Sadashiv Nagar">Sadashiv Nagar</option>
+                                <option value="Mandoli Road">Mandoli Road</option>
+                                <option value="RPD Cross">RPD Cross</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="search-divider"></div>
+                    <div class="search-group">
+                        <i class="fas fa-home"></i>
+                        <div class="search-input-box">
+                            <label for="hero-type">Property Type</label>
+                            <select id="hero-type">
+                                <option value="all">All Types</option>
+                                <option value="sale">Residential For Sale</option>
+                                <option value="rent">Rental Homes & Suites</option>
+                                <option value="commercial">Commercial & Offices</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="search-divider"></div>
+                    <div class="search-group">
+                        <i class="fas fa-wallet"></i>
+                        <div class="search-input-box">
+                            <label for="hero-budget">Max Budget</label>
+                            <select id="hero-budget">
+                                <option value="all">Any Budget</option>
+                                <option value="8000000">Under ₹80 Lakhs</option>
+                                <option value="15000000">Under ₹1.5 Crore</option>
+                                <option value="25000000">Under ₹2.5 Crore</option>
+                                <option value="above">Above ₹2.5 Crore</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-search">
+                        <i class="fas fa-search"></i> <span>Search Properties</span>
+                    </button>
+                </form>
+            </div>
+
+            <div class="hero-cta" style="margin-top: 30px;">
+                <a href="#properties" class="btn-primary"><i class="fas fa-compass"></i> Explore Properties</a>
+                <a href="#contact" class="btn-secondary"><i class="fas fa-handshake"></i> List Your Property</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Animated Achievement Counters Section -->
+    <section class="stats-section" id="stats">
+        <div class="container stats-grid">
+            <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+                <div class="stat-icon"><i class="fas fa-users"></i></div>
+                <div class="stat-number-wrapper">
+                    <h3 class="counter" data-target="250">0</h3>
+                    <span class="stat-plus">+</span>
+                </div>
+                <p>Happy Families & Investors</p>
+            </div>
+            <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+                <div class="stat-icon"><i class="fas fa-award"></i></div>
+                <div class="stat-number-wrapper">
+                    <h3 class="counter" data-target="15">0</h3>
+                    <span class="stat-plus">+</span>
+                </div>
+                <p>Years of Belagavi Market Trust</p>
+            </div>
+            <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
+                <div class="stat-icon"><i class="fas fa-coins"></i></div>
+                <div class="stat-number-wrapper">
+                    <span class="stat-prefix">₹</span>
+                    <h3 class="counter" data-target="150">0</h3>
+                    <span class="stat-plus"> Cr+</span>
+                </div>
+                <p>Worth of Properties Handled</p>
+            </div>
+            <div class="stat-card" data-aos="zoom-in" data-aos-delay="400">
+                <div class="stat-icon"><i class="fas fa-file-shield"></i></div>
+                <div class="stat-number-wrapper">
+                    <h3 class="counter" data-target="100">0</h3>
+                    <span class="stat-plus">%</span>
+                </div>
+                <p>Verified Clear Legal Titles</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Properties Section -->
+    <section class="properties" id="properties">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="sub-heading">EXCLUSIVE LISTINGS</span>
+                <h2>Featured Properties in Belagavi</h2>
+                <p>Hand-picked luxury residences, prime commercial real estate, and high-yielding investment assets.</p>
+            </div>
+
+            <!-- Property Interactive Filter Tabs -->
+            <div class="property-filter-tabs" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-tab active" data-filter="all"><i class="fas fa-th-large"></i> All
+                    Listings</button>
+                <button class="filter-tab" data-filter="sale"><i class="fas fa-tag"></i> For Sale</button>
+                <button class="filter-tab" data-filter="rent"><i class="fas fa-key"></i> For Rent</button>
+                <button class="filter-tab" data-filter="commercial"><i class="fas fa-briefcase"></i> Commercial</button>
+            </div>
+
+            <div class="properties-grid">
+                <!-- Property Card 1 -->
+                <div class="property-card" data-category="sale" data-location="Tilakwadi" data-price="14500000"
+                    data-aos="zoom-in" data-aos-delay="100">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Luxury Villa">
+                        <div class="property-badge">For Sale</div>
+                        <div class="property-price-tag">₹1.45 Cr</div>
+                    </div>
+                    <div class="property-content">
+                        <h3>Premium Villa in Tilakwadi</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Tilakwadi, Belagavi</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 4 Beds</span>
+                            <span><i class="fas fa-bath"></i> 3 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 2400 sqft</span>
+                        </div>
+                        <button class="btn-outline-full view-details-btn" data-prop-id="prop1">
+                            <span>View Details & Virtual Tour</span> <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Property Card 2 -->
+                <div class="property-card" data-category="rent" data-location="Hindwadi" data-price="25000"
+                    data-aos="zoom-in" data-aos-delay="200">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Modern Apartment">
+                        <div class="property-badge rent">For Rent</div>
+                        <div class="property-price-tag rent-price">₹25,000 / mo</div>
+                    </div>
+                    <div class="property-content">
+                        <h3>Luxury 3BHK Apartment</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Hindwadi, Belagavi</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 3 Beds</span>
+                            <span><i class="fas fa-bath"></i> 2 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 1600 sqft</span>
+                        </div>
+                        <button class="btn-outline-full view-details-btn" data-prop-id="prop2">
+                            <span>View Details & Virtual Tour</span> <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Property Card 3 -->
+                <div class="property-card" data-category="commercial" data-location="Camp Area" data-price="32000000"
+                    data-aos="zoom-in" data-aos-delay="300">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Commercial Space">
+                        <div class="property-badge commercial">Commercial</div>
+                        <div class="property-price-tag commercial-price">₹3.20 Cr</div>
+                    </div>
+                    <div class="property-content">
+                        <h3>Prime Commercial Space</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Camp Area, Belagavi</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-building"></i> Office Suite</span>
+                            <span><i class="fas fa-car"></i> 12 Parking</span>
+                            <span><i class="fas fa-vector-square"></i> 3000 sqft</span>
+                        </div>
+                        <button class="btn-outline-full view-details-btn" data-prop-id="prop3">
+                            <span>View Details & Brochure</span> <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Property Card 4 -->
+                <div class="property-card" data-category="sale" data-location="Sadashiv Nagar" data-price="21000000"
+                    data-aos="zoom-in" data-aos-delay="100">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Duplex Bungalow">
+                        <div class="property-badge">For Sale</div>
+                        <div class="property-price-tag">₹2.10 Cr</div>
+                    </div>
+                    <div class="property-content">
+                        <h3>Ultra-Modern Duplex Bungalow</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Sadashiv Nagar, Belagavi</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 5 Beds</span>
+                            <span><i class="fas fa-bath"></i> 4 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 3200 sqft</span>
+                        </div>
+                        <button class="btn-outline-full view-details-btn" data-prop-id="prop4">
+                            <span>View Details & Virtual Tour</span> <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Property Card 5 -->
+                <div class="property-card" data-category="commercial" data-location="RPD Cross" data-price="65000"
+                    data-aos="zoom-in" data-aos-delay="200">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Office Suite">
+                        <div class="property-badge commercial">For Lease</div>
+                        <div class="property-price-tag rent-price">₹65,000 / mo</div>
+                    </div>
+                    <div class="property-content">
+                        <h3>Executive Corporate Office Suite</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> RPD Cross, Belagavi</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-laptop-code"></i> Furnished</span>
+                            <span><i class="fas fa-layer-group"></i> 2nd Floor</span>
+                            <span><i class="fas fa-vector-square"></i> 1800 sqft</span>
+                        </div>
+                        <button class="btn-outline-full view-details-btn" data-prop-id="prop5">
+                            <span>View Details & Brochure</span> <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Property Card 6 -->
+                <div class="property-card" data-category="sale" data-location="Mandoli Road" data-price="7500000"
+                    data-aos="zoom-in" data-aos-delay="300">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Designer Penthouse">
+                        <div class="property-badge">For Sale</div>
+                        <div class="property-price-tag">₹75 Lakhs</div>
+                    </div>
+                    <div class="property-content">
+                        <h3>Designer 2BHK Luxury Penthouse</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Mandoli Road, Belagavi</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 2 Beds</span>
+                            <span><i class="fas fa-bath"></i> 2 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 1350 sqft</span>
+                        </div>
+                        <button class="btn-outline-full view-details-btn" data-prop-id="prop6">
+                            <span>View Details & Virtual Tour</span> <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Smart EMI & Investment Calculator Section -->
+    <section class="calculator-section" id="calculator">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="sub-heading">INVESTMENT PLANNING</span>
+                <h2>Smart <span class="highlight">EMI Calculator</span></h2>
+                <p>Evaluate your financing instantly. Adjust property value, down payment, interest, and loan duration
+                    to see your exact monthly commitment.</p>
+            </div>
+
+            <div class="calc-card" data-aos="zoom-in">
+                <div class="calc-controls">
+                    <div class="slider-group">
+                        <div class="slider-header">
+                            <label for="calc-price">Property Value</label>
+                            <span class="slider-val" id="val-price">₹ 1,50,00,000</span>
+                        </div>
+                        <input type="range" id="calc-price" min="2000000" max="50000000" step="500000" value="15000000"
+                            class="custom-slider">
+                        <div class="slider-range"><span>₹ 20 Lakhs</span><span>₹ 5 Crore</span></div>
+                    </div>
+
+                    <div class="slider-group">
+                        <div class="slider-header">
+                            <label for="calc-down">Down Payment (20%)</label>
+                            <span class="slider-val" id="val-down">₹ 30,00,000</span>
+                        </div>
+                        <input type="range" id="calc-down" min="500000" max="25000000" step="250000" value="3000000"
+                            class="custom-slider">
+                        <div class="slider-range"><span>₹ 5 Lakhs</span><span>₹ 2.5 Crore</span></div>
+                    </div>
+
+                    <div class="slider-group">
+                        <div class="slider-header">
+                            <label for="calc-rate">Interest Rate (% p.a.)</label>
+                            <span class="slider-val" id="val-rate">8.5%</span>
+                        </div>
+                        <input type="range" id="calc-rate" min="6.0" max="15.0" step="0.1" value="8.5"
+                            class="custom-slider">
+                        <div class="slider-range"><span>6.0%</span><span>15.0%</span></div>
+                    </div>
+
+                    <div class="slider-group">
+                        <div class="slider-header">
+                            <label for="calc-tenure">Loan Tenure (Years)</label>
+                            <span class="slider-val" id="val-tenure">20 Years</span>
+                        </div>
+                        <input type="range" id="calc-tenure" min="5" max="30" step="1" value="20" class="custom-slider">
+                        <div class="slider-range"><span>5 Years</span><span>30 Years</span></div>
+                    </div>
+                </div>
+
+                <div class="calc-summary">
+                    <div class="summary-header">
+                        <h4>Your Monthly Installment (EMI)</h4>
+                        <div class="emi-display" id="out-emi">₹ 1,04,138 <span>/mo</span></div>
+                    </div>
+
+                    <div class="summary-breakdown">
+                        <div class="breakdown-item">
+                            <span class="label"><i class="fas fa-circle color-principal"></i> Principal Loan
+                                Amount</span>
+                            <span class="value" id="out-loan">₹ 1,20,00,000</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span class="label"><i class="fas fa-circle color-interest"></i> Total Interest
+                                Payable</span>
+                            <span class="value" id="out-interest">₹ 1,29,93,120</span>
+                        </div>
+                        <div class="breakdown-item total">
+                            <span class="label">Total Amount Payable</span>
+                            <span class="value" id="out-total">₹ 2,49,93,120</span>
+                        </div>
+                    </div>
+
+                    <div class="calc-progress-bar">
+                        <div class="progress-principal" id="bar-principal" style="width: 48%;" title="Principal Share">
+                        </div>
+                        <div class="progress-interest" id="bar-interest" style="width: 52%;" title="Interest Share">
+                        </div>
+                    </div>
+                    <div class="progress-legend">
+                        <span>Principal Share (<span id="pct-principal">48%</span>)</span>
+                        <span>Interest Share (<span id="pct-interest">52%</span>)</span>
+                    </div>
+
+                    <a href="#contact" class="btn-primary btn-block calc-cta"><i class="fas fa-check-circle"></i> Apply
+                        for Bank Home Loan Assistance</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Invest in Belagavi Section -->
+    <section class="why-belagavi" id="why-belagavi">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="sub-heading">THE SMART CITY ADVANTAGE</span>
+                <h2>Why Invest in <span class="highlight-gold">Belagavi?</span></h2>
+                <p>As Karnataka's second-largest educational and commercial hub, Belagavi offers exponential capital
+                    appreciation, supreme quality of living, and robust infrastructure.</p>
+            </div>
+
+            <div class="belagavi-grid">
+                <div class="belagavi-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-glow"></div>
+                    <div class="belagavi-icon"><i class="fas fa-city"></i></div>
+                    <h3>Smart City Infra Transformation</h3>
+                    <p>Over ₹3,000+ Crore allocated for world-class road networks, underground drainage, smart
+                        technology gardens, and reliable energy grids.</p>
+                </div>
+                <div class="belagavi-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-glow"></div>
+                    <div class="belagavi-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Educational & Healthcare Capital</h3>
+                    <p>Home to VTU, KLE University, and top institutions, attracting over 50,000+ new professionals and
+                        students annually, guaranteeing massive rental yields.</p>
+                </div>
+                <div class="belagavi-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-glow"></div>
+                    <div class="belagavi-icon"><i class="fas fa-route"></i></div>
+                    <h3>Strategic Tri-State Connectivity</h3>
+                    <p>Situated directly midway between Mumbai-Bangalore on NH-48 and just 2 hours from Goa, offering
+                        unmatched logistical and business advantages.</p>
+                </div>
+                <div class="belagavi-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card-glow"></div>
+                    <div class="belagavi-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>High Capital Appreciation</h3>
+                    <p>Property prices in Prime Belagavi (Tilakwadi, Hindwadi, Sadashiv Nagar) have consistently
+                        appreciated by 12-18% annually over the last decade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="sub-heading">OUR SPECIALITY</span>
+                <h2>Our Premium Services</h2>
+                <p>Everything you need for a seamless, transparent, and profitable real estate journey in Belagavi.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Buy Residential Homes</h3>
+                    <p>Find your luxury villa, bungalow, or premium apartment in prime locations of Belagavi for
+                        peaceful living and absolute family security.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-building-user"></i>
+                    </div>
+                    <h3>Invest in Commercial</h3>
+                    <p>Discover high-growth potential commercial shops, IT offices, and showroom plots along prime
+                        highways to elevate your business ROI.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-hand-holding-dollar"></i>
+                    </div>
+                    <h3>Property Resale & Rental</h3>
+                    <p>We connect property owners with verified, high-value buyers and respectful corporate tenants with
+                        rapid turnaround and zero hassle.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon">
+                        <i class="fas fa-scale-balanced"></i>
+                    </div>
+                    <h3>100% Transparent Dealings</h3>
+                    <p>Clear, honest mediation between owners and customers with thorough title verification, zero
+                        hidden clauses, and full ethical transparency.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container about-container">
+            <div class="about-content" data-aos="fade-right">
+                <span class="sub-heading">WHO WE ARE</span>
+                <h2>Why Choose <span class="highlight">Karunadu Properties?</span></h2>
+                <p>We are Belagavi's premier real estate mediator and advisory firm, dedicated to bridging the gap
+                    between property owners, high-net-worth investors, and prospective homebuyers. Our deep historical
+                    knowledge of Belagavi's real estate ecosystem ensures you secure the most competitive deals.</p>
+                <ul class="about-list">
+                    <li><i class="fas fa-check-circle"></i> <strong>Unrivaled Local Intelligence:</strong> Comprehensive
+                        analysis of micro-markets across all Belagavi wards.</li>
+                    <li><i class="fas fa-check-circle"></i> <strong>Rigorous Title Verification:</strong> Every listing
+                        undergoes strict background checks for clean legal deeds.</li>
+                    <li><i class="fas fa-check-circle"></i> <strong>End-to-End Assistance:</strong> Personal guided site
+                        visits, legal documentation, registration, and bank loan processing.</li>
+                </ul>
+                <div class="about-stats-row">
+                    <div class="about-mini-stat">
+                        <h4>100%</h4>
+                        <span>Client Satisfaction</span>
+                    </div>
+                    <div class="about-mini-stat">
+                        <h4>0%</h4>
+                        <span>Hidden Fees</span>
+                    </div>
+                    <div class="about-mini-stat">
+                        <h4>24/7</h4>
+                        <span>Advisory Support</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image" data-aos="fade-left">
+                <img src="assets/images/banner.jpeg" alt="Karunadu Properties Banner">
+                <div class="about-image-badge">
+                    <i class="fas fa-shield-alt"></i>
+                    <div>
+                        <h5>Verified Brokerage</h5>
+                        <p>Belagavi Real Estate Trust</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="sub-heading">CLIENT STORIES</span>
+                <h2>Trusted by Investors & <span class="highlight-gold">Homeowners</span></h2>
+                <p>Read real experiences from families and business leaders who built their dreams in Belagavi with our
+                    guidance.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Finding a clean-title villa in Tilakwadi seemed impossible until I met the
+                        team at Karunadu Properties. They took care of everything from price negotiation to registrar
+                        documents. Highly professional!"</p>
+                    <div class="client-info">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80"
+                            alt="Rahul Deshpande">
+                        <div>
+                            <h4>Dr. Rahul Deshpande</h4>
+                            <span>Bought Villa in Tilakwadi</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"We were looking for prime commercial office space near Camp Area for our
+                        expanding IT consultation firm. Karunadu Properties showed us 4 incredible options and secured a
+                        great lease agreement for us!"</p>
+                    <div class="client-info">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80"
+                            alt="Sneha Kulkarni">
+                        <div>
+                            <h4>Sneha Kulkarni</h4>
+                            <span>Commercial Tenant in Camp</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"As an NRI investor looking to put savings into Belagavi property, I needed a
+                        firm I could blindly trust. Their transparency and detailed monthly valuation reports make them
+                        the absolute best in North Karnataka."</p>
+                    <div class="client-info">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80"
+                            alt="Vikram Patil">
+                        <div>
+                            <h4>Vikram Patil</h4>
+                            <span>Property Investor, Sadashiv Nagar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive FAQ Accordion Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="sub-heading">HAVE QUESTIONS?</span>
+                <h2>Frequently Asked <span class="highlight">Questions</span></h2>
+                <p>Everything you need to know about purchasing, selling, and leasing properties through Karunadu
+                    Properties.</p>
+            </div>
+
+            <div class="faq-accordion" data-aos="fade-up" data-aos-delay="100">
+                <div class="faq-item active">
+                    <div class="faq-question">
+                        <h4>How does Karunadu Properties verify the legal titles of listed properties?</h4>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Every property showcased by Karunadu Properties goes through rigorous due diligence. Our
+                            empaneled property lawyers inspect 30+ years of parent deeds, encumbrance certificates (EC),
+                            khata documents, tax receipts, and town planning approvals (BUDA/BCC) to ensure zero legal
+                            complications.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Do you provide assistance with Bank Home Loans and mortgage approvals?</h4>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, absolutely! We have official partnerships and direct coordination channels with major
+                            leading banks including SBI, HDFC Bank, ICICI Bank, Axis Bank, and Canara Bank. We guide you
+                            through documentation, application processing, and negotiating the lowest attractive
+                            interest rates.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>How can I arrange a physical site visit to properties in Belagavi?</h4>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Booking a guided private site visit is simple. Simply click any "Enquire Now" button, message
+                            our live WhatsApp widget, or call us at +91 8660377442. Our senior real estate advisor will
+                            coordinate a private vehicle trip according to your preferred schedule.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>What makes Belagavi a better real estate investment than metro cities right now?</h4>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>While Tier-1 metro property prices have reached saturation point with low dividend yields,
+                            Belagavi is experiencing explosive growth due to Smart City infrastructure projects,
+                            expanding IT hubs, and top universities—delivering significantly higher capital appreciation
+                            rates and ROI at accessible entry prices.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>I want to sell or rent out my residential/commercial property in Belagavi. How do I list it?
+                        </h4>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Get in touch with us via our Contact Form below or directly WhatsApp us photos and details of
+                            your property. Our media team will visit for professional evaluation and feature your
+                            listing across our extensive investor network for rapid closing.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <section class="contact" id="contact">
+        <div class="container contact-container">
+            <div class="contact-info" data-aos="fade-up">
+                <span class="sub-heading">LET'S CONNECT</span>
+                <h2>Get in <span class="highlight">Touch</span></h2>
+                <p>Ready to make a smart, high-yielding investment or find your dream home? Reach out to Belagavi's most
+                    trusted real estate team today.</p>
+
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <h4>Call Us Directly</h4>
+                        <p>+91 8660377442 <br> +91 8618171418</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email Support</h4>
+                        <p>karunaduproperties1@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Headquarter Location</h4>
+                        <p>Belagavi, Karnataka, India</p>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://www.instagram.com/karunaduproperties_?igsh=dXlyYWt1MzAxMHI4" target="_blank"
+                        title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="https://wa.me/918660377442" target="_blank" title="WhatsApp"><i
+                            class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="contact-form" data-aos="fade-up" data-aos-delay="200">
+                <div class="form-header">
+                    <h3>Send Us a Message</h3>
+                    <p>We typically respond within 30 minutes during business hours.</p>
+                </div>
+                <form id="enquiry-form">
+                    <div class="form-group">
+                        <i class="fas fa-user form-icon"></i>
+                        <input type="text" placeholder="Your Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <i class="fas fa-envelope form-icon"></i>
+                        <input type="email" placeholder="Your Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <i class="fas fa-phone form-icon"></i>
+                        <input type="text" placeholder="Phone / WhatsApp Number" required>
+                    </div>
+                    <div class="form-group">
+                        <i class="fas fa-building form-icon"></i>
+                        <select class="form-select">
+                            <option value="General Enquiry">I am looking to Buy / Invest</option>
+                            <option value="List Property">I want to Sell or Rent my property</option>
+                            <option value="Home Loan">Enquire about Home Loans & Finance</option>
+                            <option value="Schedule Visit">Schedule a Site Visit</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea
+                            placeholder="Tell us your specific requirements (Location preferences, budget, property type...)"
+                            rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary btn-block"><i class="fas fa-paper-plane"></i> Submit
+                        Instant Enquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <h3>KARUNADU <span>PROPERTIES</span></h3>
+                <p>BUILDING BELAGAVI. BUILDING FUTURES.</p>
+            </div>
+            <div class="footer-links-mini">
+                <a href="#home">Home</a> &bull;
+                <a href="#properties">Properties</a> &bull;
+                <a href="#calculator">EMI Calculator</a> &bull;
+                <a href="#why-belagavi">Why Belagavi</a> &bull;
+                <a href="#faq">FAQs</a> &bull;
+                <a href="#contact">Contact Support</a>
+            </div>
+            <p class="copyright">&copy; <span id="year"></span> Karunadu Properties. All rights reserved. Designed for
+                Premium Real Estate Excellence in Belagavi.</p>
+        </div>
+    </footer>
+
+    <!-- Property Quick-View & Virtual Tour Modal -->
+    <div class="modal-backdrop" id="property-modal">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <button class="modal-close" id="close-modal">&times;</button>
+                <div class="modal-body" id="modal-body-content">
+                    <!-- Dynamically injected via main.js when clicking view details -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Quick Action Widget -->
+    <div class="floating-whatsapp-widget">
+        <a href="https://wa.me/918660377442?text=Hello%2C%20I%20am%20exploring%20the%20Karunadu%20Properties%20website%20and%20would%20like%20to%20enquire%20about%20your%20premium%20real%20estate%20listings."
+            target="_blank" class="whatsapp-float-btn" title="Chat instantly with a Belagavi Real Estate Expert">
+            <div class="pulse-ring"></div>
+            <i class="fab fa-whatsapp"></i>
+            <span class="whatsapp-label">Chat with Real Estate Expert</span>
+        </a>
+    </div>
+
+    <!-- AOS Animation Library JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="main.js"></script>
+</body>
+
+</html>
