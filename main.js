@@ -23,7 +23,6 @@ document.addEventListener('DOMContentLoaded', function () {
     initPropertyFilters();
     initHeroSearch();
     initPropertyModal();
-    initEMICalculator();
     initFAQAccordion();
 });
 
@@ -386,88 +385,6 @@ function initPropertyModal() {
             closeModal();
         }
     });
-}
-
-// ==========================================
-// SMART EMI & LOAN CALCULATOR ENGINE
-// ==========================================
-function initEMICalculator() {
-    const priceInput = document.getElementById('calc-price');
-    const downInput = document.getElementById('calc-down');
-    const rateInput = document.getElementById('calc-rate');
-    const tenureInput = document.getElementById('calc-tenure');
-
-    if (!priceInput || !downInput || !rateInput || !tenureInput) return;
-
-    const valPrice = document.getElementById('val-price');
-    const valDown = document.getElementById('val-down');
-    const valRate = document.getElementById('val-rate');
-    const valTenure = document.getElementById('val-tenure');
-
-    const outEMI = document.getElementById('out-emi');
-    const outLoan = document.getElementById('out-loan');
-    const outInterest = document.getElementById('out-interest');
-    const outTotal = document.getElementById('out-total');
-
-    const barPrincipal = document.getElementById('bar-principal');
-    const barInterest = document.getElementById('bar-interest');
-    const pctPrincipal = document.getElementById('pct-principal');
-    const pctInterest = document.getElementById('pct-interest');
-
-    // Number formatter for Indian Currency Style
-    function formatINR(number) {
-        return '₹ ' + Math.round(number).toLocaleString('en-IN');
-    }
-
-    function calculateEMI() {
-        const price = parseFloat(priceInput.value);
-        const down = parseFloat(downInput.value);
-        const rate = parseFloat(rateInput.value);
-        const years = parseFloat(tenureInput.value);
-
-        // Ensure Down Payment is never more than 90% of property price
-        if (down >= price) {
-            downInput.value = Math.floor(price * 0.5);
-            return calculateEMI();
-        }
-
-        const loanAmount = price - down;
-        const monthlyRate = (rate / 12) / 100;
-        const totalMonths = years * 12;
-
-        // Mathematical compound formula for EMI
-        const emi = (loanAmount * monthlyRate * Math.pow(1 + monthlyRate, totalMonths)) / (Math.pow(1 + monthlyRate, totalMonths) - 1);
-        const totalPayment = emi * totalMonths;
-        const totalInterest = totalPayment - loanAmount;
-
-        // Update Text labels
-        valPrice.textContent = formatINR(price);
-        valDown.textContent = formatINR(down);
-        valRate.textContent = rate.toFixed(1) + '%';
-        valTenure.textContent = years + (years === 1 ? ' Year' : ' Years');
-
-        outEMI.innerHTML = `${formatINR(emi)} <span>/mo</span>`;
-        outLoan.textContent = formatINR(loanAmount);
-        outInterest.textContent = formatINR(totalInterest);
-        outTotal.textContent = formatINR(totalPayment);
-
-        // Progress Bar Calculation
-        const principalShare = Math.round((loanAmount / totalPayment) * 100);
-        const interestShare = 100 - principalShare;
-
-        barPrincipal.style.width = principalShare + '%';
-        barInterest.style.width = interestShare + '%';
-        pctPrincipal.textContent = principalShare + '%';
-        pctInterest.textContent = interestShare + '%';
-    }
-
-    // Attach real-time input event listeners
-    [priceInput, downInput, rateInput, tenureInput].forEach(slider => {
-        slider.addEventListener('input', calculateEMI);
-    });
-
-    // Run initial calculation
-    calculateEMI();
 }
 
 // ==========================================
